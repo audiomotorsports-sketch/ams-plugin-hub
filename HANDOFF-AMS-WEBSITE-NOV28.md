@@ -124,4 +124,7 @@ Things that bite:
 
 ## 8. Scheduled watches
 
-None are running. The Drive watch for the XD1000/1 photo ended Nov 25 (the product was then removed).
+No website watch is running. The Drive watch for the XD1000/1 photo ended Nov 25 (the product was then removed).
+
+Three account routines unrelated to this website work are still on and were left alone: "Super Jesse audit (every
+other day)", "Morning brief" (daily) and "Ams Blog" (daily blog draft to Gmail).
